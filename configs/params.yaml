@@ -1,0 +1,11 @@
+raw_data_path: "data/test.csv"
+processed_data_path: "data/processed_reviews.parquet"
+model_dir: "models/"
+output_dir: "outputs/"
+
+preprocessing:
+  max_features: 5000
+  stop_words: "english"
+  sample_size: 50000
+
+random_state: 42
